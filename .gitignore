@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+env/
+venv/
+.venv/
+
+# Byte-compiled / optimized / DLL files
+*.so
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Pytest
+.pytest_cache/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+dist/
+
+# Firebase / Google service account credentials
+serviceAccountKey.json
+serviceAccountKey-*.json
+google-services.json
+
+# Local secrets/env
+.env
+.env.*
+.env.local
+secrets/
+run/secrets/
+
+# Docker
+docker-compose.override.yml
+*.tar
+
+# Logs
+logs/
+*.log
+
+# Editor backups
+*~
+
+# Frontend build artifacts
+frontend/dist/
+
+# Local temp/test artifacts
+/tmp/
+temp/

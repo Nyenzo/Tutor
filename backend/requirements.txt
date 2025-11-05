@@ -1,0 +1,24 @@
+# Web Framework
+flask==3.0.0
+flask-cors==4.0.0
+
+# Firestore & Firebase
+firebase-admin==6.2.0
+google-cloud-firestore==2.13.1
+
+# Authentication
+pyjwt==2.8.0
+
+# Utilities
+python-dotenv==1.0.0
+python-dateutil==2.8.2
+
+# Code execution (for practicals - sandboxed)
+# RestrictedPython 6.2 is not available on PyPI; pin to a published stable release.
+# Chosen version: 7.4 (available on PyPI and compatible with Python 3.9+).
+RestrictedPython==7.4
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+requests==2.31.0
